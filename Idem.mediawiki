@@ -1,0 +1,66 @@
+{| class="wikitable" align="center" style="text-align: center"
+!vocabulum
+!
+!
+! colspan="2" |purpose of work
+|-
+!
+! colspan="2" |medium & own expression
+!type of medium
+!this wiki
+|-
+|gratia
+|
+|
+| colspan="2" |peace on Earth
+|-
+|
+|GitHub
+|[https://github.com/Tri9vikrama/Scarecrow Scarecrow] and [https://tri9vikrama.github.io/Scarecrow/ Scarecrow]
+|hosting for version control
+|[[Scarecrow]]
+|-
+|ius
+|
+|
+| colspan="2" |fictionalization of Christianity
+|-
+|
+|Referata
+|[http://shafar.referata.com/wiki/Main_Page Safari]
+|semantic wiki database hosting
+|[[Safari]]
+|-
+|sanctum
+|
+|
+| colspan="2" |Michaelian work on Urantia
+|-
+|
+|FANDOM
+|[https://kranditri.fandom.com/wiki/Kranditri_Wiki Kranditri]
+|entertainment news wiki hosting service
+|[[Kranditri]]
+|-
+|nomen
+|
+|
+| colspan="2" |Agneyist reparation with Indra
+|-
+|
+|Wikipedia
+|[https://en.wikipedia.org/wiki/Tributary_(disambiguation) Tributary]
+|wiki-based encyclopedia
+|[[Tributary]]
+|-
+|factum
+|
+|
+| colspan="2" |late-Piscean American nativity
+|-
+|
+|bows & arrows
+|[https://www.pf-db.com/index.php?concert_id=15432&bootleg_id=21015 Kapidhvaja]
+|Blue Öyster Cult in Honolulu
+|[[Kapidhvaja]]
+|}
