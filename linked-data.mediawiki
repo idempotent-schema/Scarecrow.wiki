@@ -1,6 +1,7 @@
 In computing, '''linked data''' (often capitalized as '''Linked Data''') is a method of publishing structured data so that it can be interlinked and become more useful through semantic queries.<ref>“Linked Data - Wikipedia.” 2019. January 9, 2019. https://en.wikipedia.org/wiki/Linked_data.</ref>
 
 == External links ==
+* https://www.w3.org/standards/semanticweb/data
 * https://www.w3.org/DesignIssues/LinkedData.html
 * https://eprints.soton.ac.uk/271285/ with [https://eprints.soton.ac.uk/271285/1/bizer-heath-berners-lee-ijswis-linked-data.pdf bizer-heath-berners-lee-ijswis-linked-data.pdf]
 
