@@ -12,6 +12,7 @@ In computing, '''linked data''' (often capitalized as '''Linked Data''') is a me
 ==== Linked Data ====
 ===== Glossary =====
 48. Linked Data
+
 A pattern for hyperlinking machine-readable data sets to each other using Semantic Web techniques, especially via the use of RDF and URIs. Enables distributed SPARQL queries of the data sets and a browsing or discovery approach to finding information (as compared to a search strategy). Linked Data is intended for access by both humans and machines. Linked Data uses the RDF family of standards for data interchange (e.g., RDF/XML, RDFa, Turtle) and query (SPARQL). If Linked Data is published on the public Web, it is generally called Linked Open Data. See also [Linked Data Principles].
 
 == External links ==
