@@ -1,5 +1,17 @@
 In computing, '''linked data''' (often capitalized as '''Linked Data''') is a method of publishing structured data so that it can be interlinked and become more useful through semantic queries.<ref>“Linked Data - Wikipedia.” 2019. January 9, 2019. https://en.wikipedia.org/wiki/Linked_data.</ref>
 
+== International Federation of Library Associations and Institutions (IFLA) ==
+=== Activities and Groups » Division of Library Services ===
+==== Information Technology Section sponsering Linked Data Special Interest Group ====
+
+== Library of Congress ==
+=== Linked Data Service ===
+
+== World Wide Web Consortium (W3C) ==
+=== Standards » Semantic Web ===
+==== Linked Data ====
+
+
 == External links ==
 * http://id.loc.gov/
 * https://www.w3.org/standards/semanticweb/data
